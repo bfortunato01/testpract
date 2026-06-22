@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
- 
+ //Esto es una prueba variada de sergio
 test('CA1 - View List of Products', async ({ page }) => {
   await page.goto('https://automationexercise.com/products');
   await expect(page.getByRole('heading', { name: 'All Products' })).toBeVisible();
