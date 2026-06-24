@@ -4,7 +4,7 @@ test('CA1 - View List of Products', async ({ page }) => {
   await page.goto('https://automationexercise.com/products');
   await expect(page.getByRole('heading', { name: 'All Products' })).toBeVisible();
 });
-
+console.log('Test executed successfully');
 test('CA2 - View Product Basic Information', async ({ page }) => {
   await page.goto('https://automationexercise.com/products');
   await expect(page.locator('body')).toContainText('Blue Top');
